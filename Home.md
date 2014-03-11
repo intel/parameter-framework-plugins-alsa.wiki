@@ -1,8 +1,32 @@
 Welcome to the parameter-framework-plugins-alsa wiki!
 
+# Abstract
 Audio HW codec vendors are using Alsa framework to write drivers. The Alsa framework allows them to expose "Alsa mixer controls" to control the codec parameters (Volumes, Switches, Processing, Interfaces...)
 
 Alsa & TinyAlsa plugins have been developped to handle the parameterizing of "Alsa mixer controls" from the parameter-framework.
+
+# Plugins overview
+
+## Alsa plugins
+Alsa plugins are based on _alsa-lib_ which is standard user space library for most of the linux distributions:
+
+http://www.alsa-project.org/main/index.php/Main_Page
+
+***
+The library `libamixer-subsystem.so` is used to handle alsa mixer controls through alsa-lib
+The library `libalsactl-subsystem.so` is used to configure alsa devices through alsa-lib
+
+## Tinyalsa plugins
+Tinyalsa plugins are based on _tinyalsa _project which is used in Android's user space:
+
+https://github.com/tinyalsa/tinyalsa
+
+***
+The library `libtinyamixer-subsystem.so` is used to handle alsa mixer controls through alsa-lib
+The library `libtinyalsactl-subsystem.so` is used to configure alsa devices through alsa-lib
+
+
+# HowTo 
 
 ***
 
