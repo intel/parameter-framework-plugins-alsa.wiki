@@ -14,6 +14,7 @@ http://www.alsa-project.org/main/index.php/Main_Page
 
 ***
 The library `libamixer-subsystem.so` is used to handle alsa mixer controls through alsa-lib
+
 The library `libalsactl-subsystem.so` is used to configure alsa devices through alsa-lib
 
 ## Tinyalsa plugins
@@ -23,6 +24,7 @@ https://github.com/tinyalsa/tinyalsa
 
 ***
 The library `libtinyamixer-subsystem.so` is used to handle alsa mixer controls through alsa-lib
+
 The library `libtinyalsactl-subsystem.so` is used to configure alsa devices through alsa-lib
 
 
