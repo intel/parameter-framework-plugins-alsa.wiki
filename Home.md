@@ -23,9 +23,9 @@ Tinyalsa plugins are based on _tinyalsa _project which is used in Android's user
 https://github.com/tinyalsa/tinyalsa
 
 ***
-The library `libtinyamixer-subsystem.so` is used to handle alsa mixer controls through alsa-lib
+The library `libtinyamixer-subsystem.so` is used to handle alsa mixer controls through tinyalsa
 
-The library `libtinyalsactl-subsystem.so` is used to configure alsa devices through alsa-lib
+The library `libtinyalsactl-subsystem.so` is used to configure alsa devices through tinyalsa
 
 
 # HowTo 
