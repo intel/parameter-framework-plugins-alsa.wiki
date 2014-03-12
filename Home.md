@@ -22,7 +22,7 @@ The library `libamixer-subsystem.so` is used to handle alsa mixer controls throu
 The library `libalsactl-subsystem.so` is used to configure alsa devices through alsa-lib
 
 ## Tinyalsa plugins
-Tinyalsa plugins are based on _tinyalsa _project which is used in Android's user space:
+Tinyalsa plugins are based on _tinyalsa_ project which is used in Android's user space:
 
 https://github.com/tinyalsa/tinyalsa
 
