@@ -10,6 +10,7 @@ numid=8,iface=MIXER,name='Headphone Playback Switch'
 
 numid=43,iface=MIXER,name='Headphone Playback Volume'
 
+[...]
+
 numid=41,iface=MIXER,name='Lineout Mux'
 
-...
