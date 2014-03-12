@@ -1,7 +1,11 @@
 Welcome to the parameter-framework-plugins-alsa wiki!
 
 # Abstract
-Audio HW codec vendors are using Alsa framework to write drivers. The Alsa framework allows them to expose "Alsa mixer controls" to control the codec parameters (Volumes, Switches, Processing, Interfaces...)
+Audio HW codec vendors are using Alsa framework to write drivers for their sound card. The Alsa framework allows them to expose:
+
+- "Alsa mixer controls" to control the sound card parameters (Volumes, Switches, Processing, Interfaces...)
+
+- Alsa devices the send/receive audio streams to/from a sound card
 
 Alsa & TinyAlsa plugins have been developped to handle the parameterizing of "Alsa mixer controls" from the parameter-framework.
 
