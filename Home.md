@@ -1,4 +1,4 @@
-Welcome to the parameter-framework-plugins-alsa wiki!
+Welcome to the Alsa plugins for the [parameter-framework](https://github.com/01org/parameter-framework/) wiki!
 
 # Abstract
 Audio HW codec vendors are using Alsa framework to write drivers for their sound card. The Alsa framework allows them to expose:
