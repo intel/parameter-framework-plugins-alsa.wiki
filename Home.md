@@ -5,9 +5,9 @@ Audio HW codec vendors are using Alsa framework to write drivers for their sound
 
 - "Alsa mixer controls" to control the sound card parameters (Volumes, Switches, Processing, Interfaces...)
 
-- Alsa devices the send/receive audio streams to/from a sound card
+- "Alsa devices" the send/receive audio streams to/from a sound card
 
-Alsa & TinyAlsa plugins have been developped to handle the parameterizing of "Alsa mixer controls" from the parameter-framework.
+Alsa & TinyAlsa plugins have been developped to handle the parameterizing of "Alsa mixer controls" and "Alsa devices" from the parameter-framework.
 
 # Plugins overview
 
