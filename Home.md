@@ -25,4 +25,4 @@ Libraries:
 * `libtinyalsactl-subsystem.so` is used to configure alsa devices through tinyalsa.
 
 # Tutorials
-*  [Use Alsa & Tinyalsa plugins to parameterize HW-Codec](https://github.com/01org/parameter-framework-plugins-alsa/wiki/Audio-HW-Codec-parameterizing-with-parameter-framework-through-Alsa-&-TinyAlsa-plugins)
+*  [Use Alsa & Tinyalsa plugins to parameterize HW-Codec](https://github.com/01org/parameter-framework-plugins-alsa/wiki/Use-Alsa-&-Tinyalsa-plugins-to-parameterize-HW-Codec)
