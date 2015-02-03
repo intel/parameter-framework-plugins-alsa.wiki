@@ -10,19 +10,17 @@ The Alsa framework allows them to expose:
 Alsa & TinyAlsa plugins have been developped to parameterize "Alsa mixer controls" and "Alsa devices" from the [parameter-framework](https://github.com/01org/parameter-framework/).
 
 # Plugins overview
-## Alsa plugins
-Alsa plugins are based on _[alsa-lib](http://www.alsa-project.org/main/index.php/Main_Page)_ which is standard user space library for most of the linux distributions.
+## Alsa plugin
+The Alsa plugin is based on _[alsa-lib](http://www.alsa-project.org/main/index.php/Main_Page)_ which is standard user space library for most of the linux distributions.
 
-Libraries:
-* `libamixer-subsystem.so` is used to handle alsa mixer controls through alsa-lib.
-* `libalsactl-subsystem.so` is used to configure alsa devices through alsa-lib.
+Library:
+* `libalsa-subsystem.so` is used to handle alsa mixer controls and configure alsa devices through alsa-lib.
 
-## Tinyalsa plugins
-Tinyalsa plugins are based on _[tinyalsa](https://github.com/tinyalsa/tinyalsa)_ project which is used in Android's user space.
+## Tinyalsa plugin
+The tinyalsa plugin is based on _[tinyalsa](https://github.com/tinyalsa/tinyalsa)_ project which is used in Android's user space.
 
-Libraries:
-* `libtinyamixer-subsystem.so` is used to handle alsa mixer controls through tinyalsa.
-* `libtinyalsactl-subsystem.so` is used to configure alsa devices through tinyalsa.
+Library:
+* `libtinyalsa-subsystem.so` is used to handle alsa mixer controls and configure alsa devices through libtinyalsa.
 
 # Tutorials
 *  [Use Alsa & Tinyalsa plugins to parameterize HW-Codec](https://github.com/01org/parameter-framework-plugins-alsa/wiki/Use-Alsa-&-Tinyalsa-plugins-to-parameterize-HW-Codec)
