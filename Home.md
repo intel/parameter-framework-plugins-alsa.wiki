@@ -22,5 +22,9 @@ The tinyalsa plugin is based on _[tinyalsa](https://github.com/tinyalsa/tinyalsa
 Library:
 * `libtinyalsa-subsystem.so` is used to handle alsa mixer controls and configure alsa devices through libtinyalsa.
 
+# Compatibility Matrix
+
+Check which plugin/core version couples are supported [[here|Compatibility Matrix]]
+
 # Tutorials
 *  [Use Alsa & Tinyalsa plugins to parameterize HW-Codec](https://github.com/01org/parameter-framework-plugins-alsa/wiki/Use-Alsa-&-Tinyalsa-plugins-to-parameterize-HW-Codec)
