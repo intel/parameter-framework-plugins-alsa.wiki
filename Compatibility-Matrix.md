@@ -10,14 +10,14 @@ For linux (cmake):
  PF core version                 | v2.3.* - v2.5.* | v2.6.*  |
 :---------------------------------|:---------------:|:-------:|
  [v1.0.0](../releases/tag/v1.0.0) | X               |         |
- [v1.0.1](../releases/tag/v1.0.0) |                 | X       |
+ [v1.0.1](../releases/tag/v1.0.1) |                 | X       |
 
 For Android (Android.mk):
 
  PF core version                 | v2.3.* - v2.5.*   | v2.6.*          |
 :---------------------------------|:-----------------:|:---------------:|
  [v1.0.0](../releases/tag/v1.0.0) | X                 | :skull:         |
- [v1.0.1](../releases/tag/v1.0.0) | :skull:           | X               |
+ [v1.0.1](../releases/tag/v1.0.1) | :skull:           | X               |
 
 
 Note: Parameter Framework v2.6.0 introduced an non retro compatible change
