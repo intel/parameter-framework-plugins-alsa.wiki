@@ -5,20 +5,8 @@ On the left: alsa plugin versions.
  - :skull: are known to be incompatible
  - Unmarked are untested and might or might not work
 
-For linux (cmake):
-
- PF core version                 | v2.3.* - v2.5.* | v2.6.*  |
-:---------------------------------|:---------------:|:-------:|
- [v1.0.0](../releases/tag/v1.0.0) | X               |         |
- [v1.0.1](../releases/tag/v1.0.1) |                 | X       |
-
-For Android (Android.mk):
-
- PF core version                 | v2.3.* - v2.5.*   | v2.6.*          |
-:---------------------------------|:-----------------:|:---------------:|
- [v1.0.0](../releases/tag/v1.0.0) | X                 | :skull:         |
- [v1.0.1](../releases/tag/v1.0.1) | :skull:           | X               |
-
-
-Note: Parameter Framework v2.6.0 introduced an non retro compatible change
-in the android build system.
+ PF core version                  | v2.3.* - v2.5.* | v2.6.*  | v3.0.*  |
+:---------------------------------|:---------------:|:-------:|:-------:|
+ [v1.0.0](../releases/tag/v1.0.0) | X               |         | :skull: |
+ [v1.0.1](../releases/tag/v1.0.1) |                 | X       | :skull: |
+ [v1.1.0](../releases/tag/v1.1.0) | :skull:         | :skull: | X       |
